@@ -1,0 +1,29 @@
+# Compiler files
+cache/
+out/
+
+# Broadcast logs (regenerable deploy artifacts — not vendored)
+/broadcast/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+lcov.info
+coverage/
+
+# node
+node_modules/
+
+# hardhat
+artifacts/
+cache_hardhat/
+typechain-types/
+
+# zerodev orchestra
+log/
+.envrc
+
+**/.DS_Store

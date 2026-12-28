@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scope": "Stage A immutable Uniswap V4 Launchpad (LaunchCoordinatorV3 + CreatorFeeHookV3 + CreatorFeeReserveV3 + CreatorFeeTermsV3 + LaunchTokenV3).",
+  "excludedPrototypes": [
+    "BuybackVestingVaultV3 (Stage B prototype — not deployed)",
+    "HolderFeeEscrowV3 (Stage C prototype — not deployed)",
+    "HolderTimeTokenV3 (Stage C prototype — not deployed)"
+  ],
+  "upgradeModel": "Immutable — no proxy, no admin, no owner, no pause switch, no ruggable LP withdrawal.",
+  "activeV3_1": {
+    "base": {
+      "chainId": 8453,
+      "coordinator": "0x184D8dE5Fde62f478630CA18f6E077C21a29c878",
+      "deployTx": "0xe9fe6db4191aa652b2798cd8aaf2e1f0342de275c8cf043ed405bb579d22603f",
+      "coordinatorCodeHash": "0x82ccf59c72bd23abd020dbd35eb13be1e3c441730b51bcf43a237a6fd9609f7d",
+      "poolManager": "0x498581fF718922c3f8e6A244956aF099B2652b2b",
+      "quoteToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "quoteSymbol": "USDC",
+      "poolFeePips": 10000,
+      "tickSpacing": 60,
+      "minimumQuoteUnits": "1000000",
+      "maximumQuoteUnitsAppPolicy": "100000000000000",
+      "launchChargeUnits": "0",
+      "hookVersion": "v3.1",
+      "explorer": "https://basescan.org/address/0x184D8dE5Fde62f478630CA18f6E077C21a29c878",
+      "verified": true
+    },
+    "bnb": {
+      "chainId": 56,
+      "coordinator": "0x99Ec053568c708c4EE46e681f1be85E632E88e15",
+      "deployTx": "0xb2ccf2e27a96079309c87d3f1ebded9b5521d94cfcd003253846ae46723d604a",
+      "coordinatorCodeHash": "0x6f283b6789fb9606d06b1eace61d7233966873d56c1f63ac84c06213b438efcf",
+      "poolManager": "0x28e2Ea090877bF75740558f6BFB36A5ffeE9e9dF",
+      "quoteToken": "0x55d398326f99059fF775485246999027B3197955",
+      "quoteSymbol": "USDT",
+      "poolFeePips": 10000,
+      "tickSpacing": 60,
+      "minimumQuoteUnits": "1000000000000000000",
+      "maximumQuoteUnitsAppPolicy": "100000000000000000000000000",
+      "launchChargeUnits": "0",
+      "hookVersion": "v3.1",
+      "explorer": "https://bscscan.com/address/0x99Ec053568c708c4EE46e681f1be85E632E88e15",
+      "verified": true
+    },
+    "robinhood": {
+      "chainId": 4663,
+      "coordinator": "0x00C3B7ba21F8DA4E41CF692BAc40aa928a53d0e0",
+      "deployTx": "0xfa0551bb4683536565a2da6b5dccf018fb8142cb4bde93b6d5abce47de195c86",
+      "coordinatorCodeHash": "0xa7e2b20f53637920a8eaac497604714a52cdd38d7e1d2e19ae8ac644c2556884",
+      "poolManager": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+      "quoteToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "quoteSymbol": "USDG",
+      "poolFeePips": 10000,
+      "tickSpacing": 60,
+      "minimumQuoteUnits": "1000000",
+      "maximumQuoteUnitsAppPolicy": "100000000000000",
+      "launchChargeUnits": "0",
+      "hookVersion": "v3.1",
+      "explorer": "https://robinhoodchain.blockscout.com/address/0x00C3B7ba21F8DA4E41CF692BAc40aa928a53d0e0",
+      "verified": "manual-blockscout-upload-pending"
+    }
+  },
+  "retiredV3_0ReadOnly": {
+    "note": "Kept read-only so tokens launched before V3.1 can still verify receipts and claim LP/creator fees.",
+    "base": {
+      "chainId": 8453,
+      "coordinator": "0xab6351dd044DEb522d1c71dfD48A6e2811dF9f60",
+      "coordinatorCodeHash": "0xa400697a0d5774be9f19b248ba09dc97faef30dcb7f708ad460e35b213077e00",
+      "hookVersion": "v3.0"
+    },
+    "bnb": {
+      "chainId": 56,
+      "coordinator": "0xc6f21583CF649f9227D4c1F80172F5c96b452F41",
+      "coordinatorCodeHash": "0xe46a7eac099a7001f298f8a7dc79034a9ac57e17bcfc947982e20f67325af894",
+      "hookVersion": "v3.0"
+    },
+    "robinhood": {
+      "chainId": 4663,
+      "coordinator": "0x99Ec053568c708c4EE46e681f1be85E632E88e15",
+      "coordinatorCodeHash": "0x447ad9714a633082a1a55bfb9a74da566bf258646993d1da14534af89c4a3017",
+      "hookVersion": "v3.0",
+      "collisionNote": "Same numeric address as BNB V3.1 by deployment nonce coincidence on separate networks."
+    }
+  }
+}

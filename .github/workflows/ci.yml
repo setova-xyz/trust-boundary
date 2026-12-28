@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  launchpad-v4:
+    name: Launchpad V3.1 (Foundry)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: contracts/launchpad-v4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: contracts/launchpad-v4/package-lock.json
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.3.5
+      - run: npm ci --ignore-scripts
+      - run: forge test --no-match-path '*Fork*'
+
+  zerodev-dca:
+    name: ZeroDev DCA Guardrail (Foundry)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: contracts/zerodev-dca
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.3.5
+      - run: forge test --no-match-path '*Fork*'
+
+  policy-and-recovery:
+    name: Policy & Recovery (TypeScript)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Policy typecheck & tests
+        working-directory: policy
+        run: |
+          npm install --no-audit --no-fund
+          npx tsc --noEmit
+          npx tsx --test src/*.test.ts
+      - name: Recovery typecheck
+        working-directory: recovery
+        run: |
+          npm install --no-audit --no-fund
+          npx tsc --noEmit
