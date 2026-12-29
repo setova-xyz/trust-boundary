@@ -7,7 +7,7 @@ If you discover a security vulnerability in any contract, policy module, or reco
 Report it privately via one of:
 
 - **GitHub Security Advisories:** https://github.com/setova-xyz/trust-boundary/security/advisories/new
-- **Email:** `security@setova.xyz`
+- **Email:** `contact@setova.xyz`
 
 Please include:
 - The affected contract or module path (and chain/address if applicable)
