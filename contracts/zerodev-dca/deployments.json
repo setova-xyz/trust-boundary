@@ -63,6 +63,26 @@
         "implementationVerified": "manual-blockscout-upload-pending"
       },
       "note": "Implementation bytecode is identical to BNB (0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF)."
+    },
+    "arbitrum": {
+      "chainId": 42161,
+      "proxy": "0xedF4B23B458d7bc4a15d52d554257fAf4948d21B",
+      "implementation": "0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF",
+      "owner": "0x1487eB5aED25466f9bb9dd59e45Aee7f7e6A3FD7",
+      "deployTx": "0xfc757ecbc77616df2bf93c16e5668cb111bdc3a52840c1758bb96741ab9c48a7",
+      "features": {
+        "cctp": null,
+        "modeSell": {
+          "mode": 4,
+          "upgradedAt": "2026-12-31"
+        }
+      },
+      "explorers": {
+        "proxy": "https://arbiscan.io/address/0xedF4B23B458d7bc4a15d52d554257fAf4948d21B",
+        "implementation": "https://arbiscan.io/address/0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF",
+        "proxyVerified": true,
+        "implementationVerified": "bytecode-matched-locally"
+      }
     }
   }
 }

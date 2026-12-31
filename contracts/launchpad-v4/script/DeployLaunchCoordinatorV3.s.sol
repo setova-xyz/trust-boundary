@@ -26,6 +26,10 @@ contract DeployLaunchCoordinatorV3 {
     address public constant ROBINHOOD_USDG = 0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168;
     uint256 public constant ROBINHOOD_MINIMUM_QUOTE = 1_000_000; // 1 USDG ($1 min, 6 decimals)
 
+    address public constant ARBITRUM_POOL_MANAGER = 0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32;
+    address public constant ARBITRUM_USDC = 0xaf88d065e77c8cC2239327C5EDb3A432268e5831;
+    uint256 public constant ARBITRUM_MINIMUM_QUOTE = 1_000_000; // 1 USDC ($1 min, 6 decimals)
+
     uint24 public constant POOL_FEE_PIPS = 10000; // 1.00%
     int24 public constant TICK_SPACING = 60;
     uint256 public constant LAUNCH_CHARGE = 0;
@@ -48,6 +52,10 @@ contract DeployLaunchCoordinatorV3 {
             poolManager = ROBINHOOD_POOL_MANAGER;
             quote = ROBINHOOD_USDG;
             minimumQuote = ROBINHOOD_MINIMUM_QUOTE;
+        } else if (block.chainid == 42161) {
+            poolManager = ARBITRUM_POOL_MANAGER;
+            quote = ARBITRUM_USDC;
+            minimumQuote = ARBITRUM_MINIMUM_QUOTE;
         } else {
             revert("Unsupported chain");
         }

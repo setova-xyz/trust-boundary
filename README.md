@@ -28,6 +28,7 @@ See [`contracts/launchpad-v4/deployments.json`](./contracts/launchpad-v4/deploym
 | Network | Chain ID | `LaunchCoordinatorV3` | Explorer Verification |
 |---|---|---|---|
 | Base | 8453 | [`0x184D8dE5Fde62f478630CA18f6E077C21a29c878`](https://basescan.org/address/0x184D8dE5Fde62f478630CA18f6E077C21a29c878) | BaseScan: **Verified** |
+| Arbitrum One | 42161 | [`0x99Ec053568c708c4EE46e681f1be85E632E88e15`](https://arbiscan.io/address/0x99Ec053568c708c4EE46e681f1be85E632E88e15) | Arbiscan: **Verified** |
 | BNB Chain | 56 | [`0x99Ec053568c708c4EE46e681f1be85E632E88e15`](https://bscscan.com/address/0x99Ec053568c708c4EE46e681f1be85E632E88e15) | BscScan: **Verified** |
 | Robinhood Chain | 4663 | [`0x00C3B7ba21F8DA4E41CF692BAc40aa928a53d0e0`](https://robinhoodchain.blockscout.com/address/0x00C3B7ba21F8DA4E41CF692BAc40aa928a53d0e0) | Blockscout: manual upload pending |
 
@@ -40,6 +41,7 @@ See [`contracts/zerodev-dca/deployments.json`](./contracts/zerodev-dca/deploymen
 | Network | Chain ID | Proxy (`DcaHookProxy`) | Implementation (`DcaSpendGrantHook`) | Owner | Explorer Verification |
 |---|---|---|---|---|---|
 | Base | 8453 | [`0xedF4B23B458d7bc4a15d52d554257fAf4948d21B`](https://basescan.org/address/0xedF4B23B458d7bc4a15d52d554257fAf4948d21B) | [`0x702cF0b8d4E1D03494a00d776E6cD7b629DbBd79`](https://basescan.org/address/0x702cF0b8d4E1D03494a00d776E6cD7b629DbBd79) | `0x1487…3FD7` | Proxy: **Verified** · Impl: submitted/pending |
+| Arbitrum One | 42161 | [`0xedF4B23B458d7bc4a15d52d554257fAf4948d21B`](https://arbiscan.io/address/0xedF4B23B458d7bc4a15d52d554257fAf4948d21B) | [`0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF`](https://arbiscan.io/address/0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF) | `0x1487…3FD7` | Proxy: **Verified** · Impl: bytecode matched locally |
 | BNB Chain | 56 | [`0xedF4B23B458d7bc4a15d52d554257fAf4948d21B`](https://bscscan.com/address/0xedF4B23B458d7bc4a15d52d554257fAf4948d21B) | [`0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF`](https://bscscan.com/address/0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF) | `0x1487…3FD7` | Proxy: **Verified** · Impl: **Verified** |
 | Robinhood Chain | 4663 | [`0xedF4B23B458d7bc4a15d52d554257fAf4948d21B`](https://robinhoodchain.blockscout.com/address/0xedF4B23B458d7bc4a15d52d554257fAf4948d21B) | [`0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF`](https://robinhoodchain.blockscout.com/address/0x39f8379Cc45524297C1609e6Cd9fD3EA6EdD97AF) | `0x1487…3FD7` | Blockscout: manual upload pending (identical bytecode to BNB) |
 

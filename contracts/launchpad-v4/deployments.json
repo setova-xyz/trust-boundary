@@ -58,6 +58,23 @@
       "hookVersion": "v3.1",
       "explorer": "https://robinhoodchain.blockscout.com/address/0x00C3B7ba21F8DA4E41CF692BAc40aa928a53d0e0",
       "verified": "manual-blockscout-upload-pending"
+    },
+    "arbitrum": {
+      "chainId": 42161,
+      "coordinator": "0x99Ec053568c708c4EE46e681f1be85E632E88e15",
+      "deployTx": "0x12af93ae414f88abffeb8f1ce1107b6013d50d2992e956ed3df3413e638c7a3b",
+      "coordinatorCodeHash": "0xca692be4e9b3b907e87c884e2081e41cea11291d7375fc49eaa8b6fddf7866cc",
+      "poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+      "quoteToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "quoteSymbol": "USDC",
+      "poolFeePips": 10000,
+      "tickSpacing": 60,
+      "minimumQuoteUnits": "1000000",
+      "maximumQuoteUnitsAppPolicy": "100000000000000",
+      "launchChargeUnits": "0",
+      "hookVersion": "v3.1",
+      "explorer": "https://arbiscan.io/address/0x99Ec053568c708c4EE46e681f1be85E632E88e15",
+      "verified": true
     }
   },
   "retiredV3_0ReadOnly": {
